@@ -88,15 +88,13 @@ Selanjutnya membuat halaman untuk menampilkan datanya yang berada di */app/views
 
 </html>
 ```
-Terdapat fungsi pada kode javascriptnya yang mana untuk memunculkan dialog konfirmasi apabila tombol delete di klik.
-
 Pada button `Add` terdapat `href="/user/tambahdata"` yang mana apabila tombol tersebut di klik maka akan mengarah pada controller `user` kemudian memanggil fungsi tambahdata.
 
 Sedangkan button edit terdapat `href="/user/edit/<?= $row['id']; ?>"` yang mana ketika button di klik maka akan mengarah ke controller `user` dan memanggil fungsi edit.
 
 ![](https://github.com/NugraheniS/CRUD_CI_1800016132/blob/master/Codeigniter4/Pictures/14.jpg)
 
-Tambahkan juga peringatan (alert) jika nantinya button delete di klik maka akan muncul dialog konfirmasi. 
+Terdapat fungsi pada kode javascriptnya yang mana untuk memunculkan dialog konfirmasi (alert) apabila tombol delete di klik.
 
 ## 3. Membuat controller user
 Kemudian buat controller untuk menampilkan viewnya, yang berada di */app/controller* lalu beri nama `User.php`, kemudian tambahkan kodenya seperti berikut ini.
@@ -250,7 +248,7 @@ Setelah itu buka controller `User.php` kemudian tambahkan fungsi seperti berikut
 
 ![](https://github.com/NugraheniS/CRUD_CI_1800016132/blob/master/Codeigniter4/Pictures/5.jpg)
 
-Pada fungsi tersebut apabila button save di klik, maka akan mengambil hasil input dari form dan memanggil fungsi saveUser untuk menyimpan datanya ke dalam database, lalu di arahkan ke halaman user untuk menampilkan hasilnya.
+Pada fungsi tersebut apabila button save di klik, maka akan mengambil hasil input dari form dan memanggil fungsi `saveUser` untuk menyimpan datanya ke dalam database, lalu di arahkan ke halaman user untuk menampilkan hasilnya.
 
 ## 10. Membuat fungsi delete pada controller
 Kemudian buat fungsi delete untuk menghapus data pada controller `User.php`. lalu tambahkan kode seperti ini.
